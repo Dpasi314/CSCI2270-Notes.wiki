@@ -11,7 +11,7 @@
 
 [Visual](https://github.com/Dpasi314/CSCI2270-Notes/blob/master/Feb22-2016.cpp#L93)
 
-### Notes on Red-Black Trees
+## Notes on Red-Black Trees
 [Balancing and Setup](https://github.com/Dpasi314/CSCI2270-Notes/blob/master/Mar7-2016.md#tree-balancing)
 
 [Properties of an RB Tree](https://github.com/Dpasi314/CSCI2270-Notes/blob/master/Mar7-2016.md#properties-of-a-red-black-tree)
