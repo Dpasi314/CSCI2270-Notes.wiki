@@ -21,3 +21,7 @@
 [Rotation Algorithm](https://github.com/Dpasi314/CSCI2270-Notes/blob/master/Mar7-2016.md#left-rotate-algorithim)
 
 [Inserting a Node](https://github.com/Dpasi314/CSCI2270-Notes/blob/master/Mar7-2016.md#insert-nodes)
+
+[Deleting from an RB Tree](https://github.com/Dpasi314/CSCI2270-Notes/blob/master/Mar14-2016.md#red-black-tree-delete)
+
+[Red Black Balancing](https://github.com/Dpasi314/CSCI2270-Notes/blob/master/Mar14-2016.md#red-black-balancing)
